@@ -1,0 +1,6 @@
+{
+  "name": "CircularShare",
+  "description": "Mahalle ölçeğinde sürdürülebilir eşya paylaşım, kiralama ve takas ağı. Komşularınızla matkap, çadır, merdiven gibi nadir kullanılan eşyaları güvenle paylaşın, karbon ayak izinizi azaltın.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
