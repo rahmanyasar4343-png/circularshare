@@ -1,21 +1,27 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# 📦 [Uygulama Adı] - Mahalle İçi P2P Eşya Paylaşım Platformu
 
-# Run and deploy your AI Studio app
+[Uygulama Adı], komşuların birbirleriyle güvenli ve hızlı bir şekilde eşya paylaşmasını, ödünç almasını veya kiralamasını sağlayan lokasyon tabanlı bir Peer-to-Peer (P2P) platformudur. Kullanılmayan eşyaların değerlendirilmesini teşvik ederek hem israfı önler hem de mahalle dayanışmasını artırır.
 
-This contains everything you need to run your app locally.
+## ✨ Temel Özellikler
 
-View your app in AI Studio: https://ai.studio/apps/65d8045d-20a0-4d97-89f6-1a0e9ab49163
+*   **📍 Harita Tabanlı Keşif:** Google Maps SDK entegrasyonu sayesinde kullanıcılar, çevrelerindeki paylaşıma açık eşyaları harita üzerinden interaktif olarak görebilir ve mesafeye göre filtreleyebilir.
+*   **📱 QR Kod ile Hızlı Teslimat:** Eşya teslim alırken ve iade ederken entegre QR kod sistemi kullanılarak işlemler saniyeler içinde, güvenilir bir şekilde kayıt altına alınır.
+*   **🤝 P2P İletişim:** Kullanıcılar arası doğrudan ve güvenli mesajlaşma altyapısı.
+*   **⭐ Kullanıcı Değerlendirme Sistemi:** Her işlem sonrasında tarafların birbirini puanlayabildiği şeffaf güven sistemi.
 
-## Run Locally
+## 🛠️ Kullanılan Teknolojiler (Tech Stack)
 
-**Prerequisites:**  [Android Studio](https://developer.android.com/studio)
+Projenin geliştirilmesinde aşağıdaki teknolojiler tercih edilmiştir:
 
+*   **Frontend:** HTML5, CSS3, JavaScript (veya kullandığın JS kütüphanesi)
+*   **Backend:** PHP
+*   **Veritabanı:** MySQL / PostgreSQL (Kullandığına göre düzenle)
+*   **API & Entegrasyonlar:** Google Maps SDK, [Kullanılan QR Kod Kütüphanesi]
 
-1. Open Android Studio
-2. Select **Open** and choose the directory containing this project
-3. Allow Android Studio to fix any incompatibilities as it imports the project.
-4. Create a file named `.env` in the project directory and set `GEMINI_API_KEY` in that file to your Gemini API key (see `.env.example` for an example)
-5. Remove this line from the app's `build.gradle.kts` file: `signingConfig = signingConfigs.getByName("debugConfig")`
-6. Run the app on an emulator or physical device
+## 🚀 Kurulum ve Çalıştırma
+
+Projeyi yerel ortamınızda (localhost) çalıştırmak için aşağıdaki adımları izleyebilirsiniz:
+
+1. **Depoyu Klonlayın:**
+```bash
+   git clone [https://github.com/kullaniciadin/](https://github.com/kullaniciadin/)[Uygulama-Adi].git
